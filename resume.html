@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sree Manikandan K - Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="resume-page">
+    <section class="resume-sheet">
+      <div class="resume-header">
+        <div>
+          <p class="eyebrow">Resume</p>
+          <h1>Sree Manikandan K</h1>
+          <p>B.Tech Information Technology student at Government College of Engineering, Erode.</p>
+        </div>
+        <button type="button" class="btn btn-outline resume-back-btn" id="backButton">Back to previous page</button>
+      </div>
+
+      <div class="resume-grid">
+        <section>
+          <h2>Profile</h2>
+          <p>Passionate IT student interested in web development, DevOps, full-stack projects, AI tools, and practical software learning.</p>
+        </section>
+
+        <section>
+          <h2>Education</h2>
+          <p><strong>B.Tech Information Technology</strong><br>Government College of Engineering, Erode - Anna University</p>
+        </section>
+
+        <section>
+          <h2>Skills</h2>
+          <p>C, C++, Python, JavaScript, HTML, CSS, Git/GitHub, Data Structures, Web Development, Artificial Intelligence, Data Science.</p>
+        </section>
+
+        <section>
+          <h2>Projects</h2>
+          <p><strong>SreeGeoTag:</strong> Browser-based geolocation photo-tagging app.</p>
+          <p><strong>Smart Public Transport Platform:</strong> Role-based public transport system with live tracking, ETA, PNR, SOS, and dashboards.</p>
+        </section>
+
+        <section>
+          <h2>Contact</h2>
+          <p>Email: <a href="mailto:sreemanikandankaruppusamy@gmail.com">sreemanikandankaruppusamy@gmail.com</a></p>
+          <p>Phone: <a href="tel:+919488043440">+91 94880 43440</a></p>
+          <p>GitHub: <a href="https://github.com/sreemanikandankaruppusamy-png" target="_blank" rel="noopener">sreemanikandankaruppusamy-png</a></p>
+          <p>LinkedIn: <a href="https://www.linkedin.com/in/sree-manikandan-k-9a7524364?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener">Sree Manikandan K</a></p>
+        </section>
+      </div>
+    </section>
+  </main>
+  <script>
+    document.getElementById('backButton').addEventListener('click', () => {
+      if (window.history.length > 1) {
+        window.history.back();
+      } else {
+        window.location.href = 'index.html';
+      }
+    });
+  </script>
+</body>
+</html>
