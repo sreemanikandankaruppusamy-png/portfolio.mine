@@ -1,400 +1,1036 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
+
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Sree Manikandan K - Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sree Manikandan K - Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
 </head>
+
 <body>
- 
-<div class="progress-bar" id="progressBar"></div>
- 
-<header class="nav" id="nav">
-  <div class="nav-inner">
-    <a href="#" class="logo">SM<span class="dot">.</span></a>
-    <nav class="nav-links">
-      <a href="#about">About</a>
-      <a href="#work">Work</a>
-      <a href="#skills">Skills</a>
-      <a href="#events">Events</a>
-      <a href="#timeline">Journey</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <div class="nav-actions">
-      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
-        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+
+  <div class="progress-bar" id="progressBar"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">Sree Manikandan K<span class="dot"></span></a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">Work</a>
+        <a href="#timeline">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm">Let's talk</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
       </button>
-      <a href="#contact" class="btn btn-primary btn-sm">Let's talk</a>
     </div>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</header>
- 
-<main>
- 
-  <!-- HERO -->
-  <section class="hero" id="top">
-    <div class="hero-inner">
-      <div class="hero-text">
-        <p class="eyebrow reveal">Building things, byte by byte</p>
-        <h1 class="reveal">
-          Hi, I'm <span class="highlight">Sree Manikandan K</span>.<br/>
-          IT student who likes<br/>turning ideas into code.
-        </h1>
-        <p class="hero-sub reveal">
-          Second-year B.Tech Information Technology student at Government College of Engineering, Erode.
-          I build small, useful web tools and I'm always chasing the next thing worth learning.
-        </p>
-        <div class="hero-actions reveal">
-          <a href="#work" class="btn btn-primary">View my work</a>
-          <a href="resume.html" class="btn btn-outline">View resume</a>
-          <a href="#contact" class="btn btn-outline">Contact me</a>
-        </div>
-      </div>
-      <div class="hero-photo reveal">
-        <div class="photo-frame">
-          <img src="pics 1.jpeg" alt="Portrait of Sree Manikandan K" />
-        </div>
-        <div class="photo-tag">GCE Erode, Tamil Nadu</div>
-      </div>
-    </div>
-    <a href="#about" class="scroll-cue" aria-label="Scroll down">
-      <span></span>
-    </a>
-  </section>
- 
-  <!-- ABOUT -->
-  <section class="about" id="about">
-  <div class="section-inner">
+  </header>
 
-    <div class="about-title">
-      <p class="eyebrow reveal">01 — About</p>
-      <img src="logo.png" alt="Coding Logo" class="about-logo">
-    </div>
+  <main>
 
-    <div class="about-grid">
-      <p class="about-copy reveal">
-        I’m a passionate Information Technology student currently pursuing my
-        second year, with a strong interest in building modern and useful
-        technology solutions.
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-bg-stacks" id="heroBgStacks" aria-hidden="true"></div>
+      <div class="hero-stage">
+        <h1 class="creative-wordmark reveal" aria-label="Portfolio — Sree Manikandan K">PORTFOLIO</h1>
 
-        Since joining the IT department, I have gained valuable knowledge in
-        programming, web technologies, and software development.
-
-        I’m particularly interested in Web Development and DevOps, and I’m
-        continuously improving my skills through online courses, hands-on
-        projects, and practical learning.
-
-        My goal is to keep learning, build real-world projects, and grow into
-        a skilled Full-Stack Developer and DevOps professional.
-      </p>
-
-      <div class="stat-cards">
-        <div class="stat-card reveal">
-          <span class="stat-number">2nd</span>
-          <span class="stat-label">Year, B.Tech IT</span>
-        </div>
-
-        <div class="stat-card reveal">
-          <span class="stat-number">Government College of Engineering</span>
-          <span class="stat-label">Erode, Anna University</span>
-        </div>
-
-        <div class="stat-card reveal">
-          <span class="stat-number">NATIVE</span>
-          <span class="stat-label"> Coimbatore, Tamil Nadu</span>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
-  <!-- SKILLS -->
-  <section class="skills" id="skills">
-    <div class="section-inner">
-      <p class="eyebrow reveal">02 — Skills</p>
-      <h2 class="reveal">What I work with</h2>
-      <div class="skills-groups">
-        <div class="skill-group reveal">
-          <h3>Languages</h3>
-          <div class="skill-card-grid">
-            <span class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C logo">C</span>
-            <span class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python logo">Python</span>
-            <span class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript logo">JavaScript</span>
-            <span class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5 logo">HTML/CSS</span>
-            <span class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++ logo">C++</span>
-          </div>
-        </div>
-        <div class="skill-group reveal">
-          <h3>Core CS</h3>
-          <div class="skill-card-grid">
-            <span class="skill-card"><span class="skill-icon-text">DS</span>Data Structures</span>
-            <span class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="Web development logo">Web Development</span>
-            <span class="skill-card"><span class="skill-icon-text">DE</span>Digital Electronics</span>
-            <span class="skill-card"><span class="skill-icon-text">AI</span>Artificial Intelligence</span>
-          </div>
-        </div>
-        <div class="skill-group reveal">
-          <h3>Tools &amp; Interests</h3>
-          <div class="skill-card-grid">
-            <span class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git logo">Git/GitHub</span>
-            <span class="skill-card"><span class="skill-icon-text">AI</span>AI Tools</span>
-            <span class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Data science logo">Data Science</span>
-            <span class="skill-card"><span class="skill-icon-text">PS</span>Problem Solving</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
- 
-  <!-- PROJECTS -->
-  <section class="work" id="work">
-    <div class="section-inner">
-      <p class="eyebrow reveal">03 — Work</p>
-      <h2 class="reveal">Selected projects</h2>
-      <div class="project-grid">
- 
-        <article class="project-card reveal">
-          <div class="project-thumb thumb-1"></div>
-          <div class="project-body">
-            <h3>SreeGeoTag</h3>
-            <p> In Processing A client-side geolocation photo-tagging web app — capture a photo and stamp it with your live location, right in the browser. Why this project - Ads Free, Free cost, User friendly.</p>
-            <div class="tag-row">
-              <span class="tag">JavaScript/HTML/CSS</span>
-              <span class="tag">Geolocation API</span>
-              <span class="tag">My SQL</span>
+        <div class="creative-bottom-grid">
+          <div class="creative-col creative-col--left reveal">
+            <svg class="creative-emblem" viewBox="0 0 72 44" aria-hidden="true">
+              <circle cx="22" cy="22" r="18" fill="currentColor" />
+              <circle cx="46" cy="22" r="15" fill="none" stroke="currentColor" stroke-width="5.5" />
+            </svg>
+            <p class="creative-copy">
+              Second-year B.Tech Information Technology student at Government College of Engineering, Erode.
+              Building useful web apps, interactive tools &amp; AI projects.
+            </p>
+            <div class="hero-actions">
+              <a href="#work" class="btn btn-primary hero-btn hero-btn--work">
+                <span>View my work</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </a>
+              <a href="resume.html" class="btn hero-btn hero-btn--resume">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="16" y1="13" x2="8" y2="13" />
+                  <line x1="16" y1="17" x2="8" y2="17" />
+                </svg>
+                <span>View resume</span>
+              </a>
+              <a href="#contact" class="btn hero-btn hero-btn--contact">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 2 11 13" />
+                  <path d="M22 2 15 22l-4-9-9-4Z" />
+                </svg>
+                <span>Contact me</span>
+              </a>
             </div>
-            <a href="#" class="project-link" target="_blank" rel="noopener noreferrer">View project <span>→</span></a>
           </div>
-        </article>
- 
-        <article class="project-card reveal">
-          <div class="project-thumb thumb-2"></div>
-          <div class="project-body">
-            <h3>Smart Public Transport Platform</h3>
-            <p> Our Smart Public Transport Platform is a unified digital system for managing bus and railway operations, including live tracking, staff duties, passenger services, and safety monitoring.
-It provides real-time transport insights, AI-based ETA and decision support, PNR services, SOS alerts, and intelligent safety features through role-based dashboards..</p>
-            <div class="tag-row">
-              <span class="tag">HTML/CSS/Javascript</span>
-              <span class="tag">Node JS</span>
-            </div>
-            <a href="https://smartpublictransport.netlify.app/proj1.html" class="project-link">View project <span>→</span></a>
+
+          <div class="creative-portrait-slot">
+            <img src="suit-portrait-cutout.png" alt="Portrait of Sree Manikandan K" class="creative-portrait reveal" />
           </div>
-        </article>
- 
-        <article class="project-card reveal">
-          <div class="project-thumb thumb-3"></div>
-          <div class="project-body">
-            <h3>Upcoming Project</h3>
-            <p>planning is processing.</p>
-            <div class="tag-row">
-              <span class="tag">C</span>
-              <span class="tag">Software</span>
-            </div>
-            <a href="#" class="project-link">View project <span>→</span></a>
+
+          <div class="creative-col creative-col--right reveal">
+            <strong class="creative-name">Sree Manikandan K</strong>
+            <p class="creative-copy">
+              IT student who likes turning ideas into scalable code — exploring web development, interactive interfaces,
+              and practical software engineering.
+            </p>
+            <span class="hero-location-pill">GCE Erode, Tamil Nadu</span>
           </div>
-        </article>
- 
+        </div>
       </div>
-    </div>
-  </section>
- 
-<!-- EVENTS -->
-<section class="events" id="events">
-  <div class="section-inner">
+      <a href="#about" class="scroll-cue" aria-label="Scroll down">
+        <span></span>
+      </a>
+    </section>
 
-    <p class="eyebrow reveal">04 — Events</p>
-    <h2 class="reveal">Hackathons &amp; Workshops</h2>
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="section-inner">
 
-    <div class="event-grid">
-
-      <!-- EVENT 1 -->
-      <article class="event-card reveal">
-
-        <div class="event-image">
-          <img src="techfinix hackathon.png" alt="Techfinix 2025">
+        <div class="about-title">
+          <p class="eyebrow reveal">01 — About</p>
+          <img src="logo.png" alt="Coding Logo" class="about-logo">
         </div>
 
-        <div class="event-content">
+        <div class="about-grid">
+          <p class="about-copy reveal">
 
-          <span class="event-type">Hackathon</span>
 
-          <h3>Techfinix'25</h3>
+            Since joining the IT department, I have gained valuable knowledge in
+            programming, web technologies, and software development. <br>
 
-          <p>
-            Participated in my first technical symposium at Paavai
-            Engineering College on November 7 &amp; 8, 2025.
-            Participated in the Logical Festia event and gained
-            valuable technical experience.
+            I am an aspiring **AI Engineer** passionate about building intelligent solutions that solve real-world
+            problems. I am exploring Artificial Intelligence, Machine Learning, Deep Learning, and Generative AI while
+            developing my skills in Python, data science, and AI-powered application development.
+
+            My goal is to transform innovative ideas into practical AI solutions, build intelligent systems, and
+            contribute to the future of technology through continuous learning and experimentation.
           </p>
 
-          <div class="event-details">
-            <span>📅 Nov 2025</span>
-            <span>🏫 Paavai Engineering College</span>
-          </div>
+          <div class="stat-cards">
+            <div class="stat-card stat-card--compact reveal">
+              <div class="stat-head">
+                <span class="stat-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                    <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                  </svg>
+                </span>
+                <span class="stat-tag">Academic</span>
+              </div>
+              <span class="stat-number">2nd</span>
+              <span class="stat-label">Year, B.Tech IT</span>
+            </div>
 
-          <a
-            href="techfinix hackathon.png"
-            target="_blank"
-            class="certificate-btn">
-            📜 View Certificate
-          </a>
+            <div class="stat-card stat-card--compact reveal">
+              <div class="stat-head">
+                <span class="stat-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </span>
+                <span class="stat-tag">Hometown</span>
+              </div>
+              <span class="stat-number">NATIVE</span>
+              <span class="stat-label">Coimbatore, Tamil Nadu</span>
+            </div>
 
-        </div>
-      </article>
-
-
-      <!-- EVENT 2 -->
-      <article class="event-card reveal">
-
-        <div class="event-image">
-          <img src="cse certificate.jpeg" alt="">
-          
-        </div>
-
-        <div class="event-content">
-
-          <span class="event-type">Hackathon</span>
-
-          <h3>Smart Campus Hackathon'26</h3>
-
-          <p>
-            Participated in a hands-on hackathon and the We build the application of Digital attendance Management System.
-          </p>
-
-          <div class="event-details">
-            <span>📅 Jan 2026</span>
-            <span>💻 GCE Erode</span>
-          </div>
-
-          <a
-            href="cse certificate.jpeg"
-            target="_blank"
-            class="certificate-btn">
-            📜 View Certificate
-          </a>
-
-        </div>
-      </article>
-
-
-    </div>
-  </div>
-</section>
-
-  <!-- TIMELINE -->
-  <section class="timeline" id="timeline">
-    <div class="section-inner">
-      <p class="eyebrow reveal">05 — Journey</p>
-      <h2 class="reveal">Education &amp; milestones</h2>
-      <div class="timeline-list">
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <span class="timeline-date">Present</span>
-            <h4>2nd Year, B.Tech Information Technology</h4>
-            <p>Government College of Engineering, Erode — Anna University (Regulation 2025)</p>
+            <div class="stat-card stat-card--wide reveal">
+              <div class="stat-head">
+                <span class="stat-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M3 21h18" />
+                    <path d="M5 21V7l7-4 7 4v14" />
+                    <path d="M9 21v-6h6v6" />
+                    <path d="M9 10h.01M15 10h.01" />
+                  </svg>
+                </span>
+                <span class="stat-tag">Institution</span>
+              </div>
+              <span class="stat-number">Government College of Engineering</span>
+              <span class="stat-label">Erode, Anna University</span>
+            </div>
           </div>
         </div>
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <span class="timeline-date">Year 1</span>
-            <h4>Foundations</h4>
-            <p>Built core programming fundamentals and started exploring web development on the side.</p>
+
+      </div>
+    </section>
+    <!-- SKILLS -->
+    <section class="skills" id="skills">
+      <div class="skills-sky" id="skillsSky">
+        <div class="skills-sky-deco" id="skillsSkyDeco" aria-hidden="true"></div>
+        <div class="skills-sky-interactive" id="skillsSkyInteractive"></div>
+      </div>
+      <div class="section-inner">
+        <p class="eyebrow reveal">02 — Skills</p>
+        <h2 class="reveal">What I work with</h2>
+        <div class="skills-sky-corridor" id="skillsSkyCorridor" aria-hidden="true"></div>
+        <div class="skills-groups">
+          <div class="skill-group reveal">
+            <h3>Languages</h3>
+            <div class="skill-card-grid">
+              <span class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg"
+                  alt="C logo">C</span>
+              <span class="skill-card"><img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+                  alt="Python logo">Python</span>
+              <span class="skill-card"><img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                  alt="JavaScript logo">JavaScript</span>
+              <span class="skill-card"><img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
+                  alt="TypeScript logo">TypeScript</span>
+              <span class="skill-card"><img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+                  alt="HTML5 logo">HTML/CSS</span>
+              <span class="skill-card"><img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg"
+                  alt="C++ logo">C++</span>
+            </div>
           </div>
-        </div>
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <span class="timeline-date">Next</span>
-            <h4>Full-stack growth</h4>
-            <p>Improving full-stack development skills through practical projects and learning.</p>
+          <div class="skill-group reveal">
+            <h3>Frameworks &amp; Core CS</h3>
+            <div class="skill-card-grid">
+              <span class="skill-card"><img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+                  alt="Node.js logo">Node.js</span>
+              <span class="skill-card"><span class="skill-icon-text">EX</span>Express.js</span>
+              <span class="skill-card"><img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+                  alt="React Native logo">React Native</span>
+              <span class="skill-card"><img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg"
+                  alt="AngularJS logo">AngularJS</span>
+              <span class="skill-card"><span class="skill-icon-text">P3</span>Phaser 3</span>
+              <span class="skill-card"><span class="skill-icon-text">DS</span>Data Structures</span>
+              <span class="skill-card"><img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+                  alt="Web development logo">Web Development</span>
+              <span class="skill-card"><span class="skill-icon-text">DE</span>Digital Electronics</span>
+              <span class="skill-card"><span class="skill-icon-text">AI</span>Artificial Intelligence</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Databases &amp; Tools</h3>
+            <div class="skill-card-grid">
+              <span class="skill-card"><img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg"
+                  alt="Firebase logo">Firebase</span>
+              <span class="skill-card"><img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"
+                  alt="MongoDB logo">MongoDB</span>
+              <span class="skill-card"><img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg"
+                  alt="SQLite logo">SQLite</span>
+              <span class="skill-card"><img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
+                  alt="Git logo">Git/GitHub</span>
+              <span class="skill-card"><span class="skill-icon-text">AI</span>AI Tools</span>
+              <span class="skill-card"><img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg"
+                  alt="Data science logo">Data Science</span>
+              <span class="skill-card"><span class="skill-icon-text">PS</span>Problem Solving</span>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
- 
-  <!-- CONTACT -->
-  <section class="contact" id="contact">
-    <div class="section-inner">
-      <p class="eyebrow reveal">06 — Contact</p>
-      <h2 class="reveal"> Open To Talk.</h2>
-      <p class="contact-sub reveal">Have a project, an internship, or just want to talk tech? My inbox is open.</p>
- 
-      <div class="contact-grid">
-        <form class="contact-form reveal" id="contactForm" action="https://formsubmit.co/sreemanikandankaruppusamy@gmail.com" method="POST">
-          <input type="hidden" name="_subject" value="New portfolio contact message" />
-          <input type="hidden" name="_captcha" value="false" />
-          <input type="hidden" name="_template" value="table" />
-          <div class="form-row">
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" placeholder="Your name" required />
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="work" id="work">
+      <div class="work-spiderweb" id="workSpiderweb" aria-hidden="true"></div>
+      <div class="section-inner">
+        <div class="work-header">
+          <div>
+            <p class="eyebrow reveal">03 — Work</p>
+            <h2 class="reveal">Selected projects</h2>
           </div>
-          <div class="form-row">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+          <div class="project-filters reveal" role="tablist" aria-label="Filter projects">
+            <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all">All
+              Projects</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="web-apps">Web
+              Apps</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false"
+              data-filter="applications">Applications</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="ai-experiments">AI
+              &amp; Experiments</button>
           </div>
-          <div class="form-row">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="4" placeholder="Tell me what you're building..." required></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary btn-wide">Send message</button>
-          <p class="form-note" id="formNote" aria-live="polite"></p>
-        </form>
- 
-        <div class="contact-links reveal">
-          <a href="mailto:sreemanikandankaruppusamy@gmail.com" class="contact-link">
-            <span class="contact-link-label">Email</span>
-            <span class="contact-link-value">sreemanikandankaruppusamy@gmail.com</span>
-          </a>
-          <input type="hidden" name="_next" value="https://YOUR-WEBSITE.com/#contact">
-          
-          
-           <a href="https://www.linkedin.com/in/sree-manikandan-k-9a7524364?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" class="contact-link">
-            <span class="contact-link-label">LinkedIn</span>
-            <span class="contact-link-value">Sree Manikandan K</span>
-          </a>
-          
-          <a href="https://github.com/sreemanikandankaruppusamy-png" target="_blank" rel="noopener" class="contact-link">
-            <span class="contact-link-label">GitHub</span>
-            <span class="contact-link-value">sreemanikandankaruppusamy-png</span>
-          </a>
-         
-          <a href="tel:+919488043440" class="contact-link">
-            <span class="contact-link-label">Mobile</span>
-            <span class="contact-link-value">+91 94880 43440</span>
-          </a>
+        </div>
+
+        <div class="project-showcase" id="projectGrid">
+
+          <!-- PROJECT 01 (FEATURED) -->
+          <article class="project-card project-card--featured reveal" data-project-id="smart-transport"
+            data-category="web-apps ai-experiments">
+            <div class="project-thumb thumb-2 project-thumb--app">
+              <div class="thumb-overlay-pills">
+                <span class="thumb-pill thumb-pill--live"><span class="status-dot" aria-hidden="true"></span>Live</span>
+                <span class="thumb-pill thumb-pill--featured">★ Featured</span>
+              </div>
+              <img src="smart-transport.png" alt="Smart Public Transport Platform preview">
+              <span class="project-index" aria-hidden="true">01</span>
+            </div>
+            <div class="project-body">
+              <p class="project-kicker">REAL-TIME · FULL-STACK · AI ETA</p>
+              <h3>Smart Public Transport Platform</h3>
+              <p>A unified digital system for managing bus and railway operations, including live tracking, staff
+                duties,
+                passenger services, AI-based ETA, PNR services, SOS alerts, and role-based dashboards.</p>
+              <div class="tag-row">
+                <span class="tag" tabindex="0" data-tooltip="HTML5">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="#E44D26" d="M3 2l1.6 18L12 22l7.4-2L21 2H3z" />
+                    <path fill="#F16529" d="M12 3.6v16.7l5.9-1.6L19.2 3.6H12z" />
+                    <path fill="#FFF"
+                      d="M12 10.2H8.4l-.2-2.4H12V5.5H5.8l.6 7H12v-2.3zm0 5.9l-2.6-.7-.2-1.9H6.9l.3 3.7 4.8 1.3v-2.4zm3.5-5.9H12v2.3h2.1l-.2 2.9-1.9.5v2.4l4.2-1.2.5-6.9h-1.2zm.4-4.7H12v2.3h3.7l.2-2.3z" />
+                  </svg>
+                  HTML
+                </span>
+                <span class="tag" tabindex="0" data-tooltip="CSS3">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="#1572B6" d="M3 2l1.6 18L12 22l7.4-2L21 2H3z" />
+                    <path fill="#33A9DC" d="M12 3.6v16.7l5.9-1.6L19.2 3.6H12z" />
+                    <path fill="#FFF"
+                      d="M12 10.2H8.3l-.2-2.4H12V5.5H5.8l.6 7H12v-2.3zm0 5.9l-2.6-.7-.2-1.9H6.9l.3 3.7 4.8 1.3v-2.4zm3.5-5.9H12v2.3h2.1l-.2 2.9-1.9.5v2.4l4.2-1.2.5-6.9h-1.2zm.4-4.7H12v2.3h3.7l.2-2.3z" />
+                  </svg>
+                  CSS
+                </span>
+                <span class="tag" tabindex="0" data-tooltip="JavaScript (ES6+)">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect width="20" height="20" x="2" y="2" rx="3" fill="#F7DF1E" />
+                    <path fill="#111"
+                      d="M12.6 16.9c0 1.4-.8 2.1-2.1 2.1-.9 0-1.6-.4-2-1.1l1.2-.8c.2.4.4.6.8.6.4 0 .6-.2.6-.8v-4.7h1.5v4.7zm1.8.8c.5.7 1.1 1.2 2.1 1.2 1 0 1.7-.5 1.7-1.3 0-.8-.5-1.1-1.6-1.6l-.5-.2c-1.3-.5-2.1-1.2-2.1-2.5 0-1.3 1-2.2 2.6-2.2 1.1 0 1.9.4 2.5 1.3l-1.2.8c-.3-.5-.7-.7-1.2-.7-.6 0-.9.3-.9.7 0 .5.3.8 1.3 1.2l.5.2c1.5.6 2.4 1.2 2.4 2.7 0 1.6-1.2 2.5-2.9 2.5-1.6 0-2.6-.7-3.1-1.7l1.2-.7z" />
+                  </svg>
+                  JavaScript
+                </span>
+                <span class="tag" tabindex="0" data-tooltip="Node.js Runtime">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="#539E43"
+                      d="M12 2L3.5 6.9v10.2L12 22l8.5-4.9V6.9L12 2zm0 2.6l6.2 3.6v7.6L12 19.4l-6.2-3.6V8.2L12 4.6z" />
+                    <path fill="#539E43" d="M12 8.2a3.8 3.8 0 1 0 0 7.6 3.8 3.8 0 0 0 0-7.6z" />
+                  </svg>
+                  Node.js
+                </span>
+              </div>
+              <div class="project-footer">
+                <div class="project-meta">
+                  <span class="project-badge project-badge--category">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                      <path d="M2 17l10 5 10-5" />
+                      <path d="M2 12l10 5 10-5" />
+                    </svg>
+                    Full stack
+                  </span>
+                  <span class="project-badge project-badge--live">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    Live
+                  </span>
+                </div>
+                <div class="project-actions">
+                  <button type="button" class="project-btn project-btn-details" data-project-open="smart-transport">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10" />
+                      <line x1="12" y1="16" x2="12" y2="12" />
+                      <line x1="12" y1="8" x2="12.01" y2="8" />
+                    </svg>
+                    View Details
+                  </button>
+                  <a href="https://github.com/sreemanikandankaruppusamy-png/startup-project" target="_blank"
+                    rel="noopener noreferrer" class="project-btn project-btn-code">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path fill="currentColor"
+                        d="M12 .5A12 12 0 0 0 8.2 23.9c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.9 4.3 18.9 4.6 18.9 4.6c.6 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.4 5.9.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z" />
+                    </svg>
+                    Code
+                  </a>
+                  <a href="https://smartpublictransport.netlify.app/proj1.html" target="_blank"
+                    rel="noopener noreferrer" class="project-btn project-btn-demo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                      <polyline points="15 3 21 3 21 9" />
+                      <line x1="10" y1="14" x2="21" y2="3" />
+                    </svg>
+                    Live Demo
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 02 -->
+          <article class="project-card reveal" data-project-id="sreegeotag" data-category="web-apps applications">
+            <div class="project-thumb thumb-1 project-thumb--app">
+              <div class="thumb-overlay-pills">
+                <span class="thumb-pill thumb-pill--progress"><span class="status-dot" aria-hidden="true"></span>In
+                  Progress</span>
+                <span class="thumb-pill">Web App</span>
+              </div>
+              <img src="sreegeotag.jpg" alt="SreeGeoTag mobile app preview">
+              <span class="project-index" aria-hidden="true">02</span>
+            </div>
+            <div class="project-body">
+              <p class="project-kicker">CLIENT-SIDE · GEOLOCATION · AD-FREE</p>
+              <h3>SreeGeoTag</h3>
+              <p>A client-side geolocation photo-tagging web app — capture a photo and stamp it with your live location
+                right in the browser. Ad-free, zero cost, and user friendly.</p>
+              <div class="tag-row">
+                <span class="tag" tabindex="0" data-tooltip="JavaScript (ES6+)">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect width="20" height="20" x="2" y="2" rx="3" fill="#F7DF1E" />
+                    <path fill="#111"
+                      d="M12.6 16.9c0 1.4-.8 2.1-2.1 2.1-.9 0-1.6-.4-2-1.1l1.2-.8c.2.4.4.6.8.6.4 0 .6-.2.6-.8v-4.7h1.5v4.7zm1.8.8c.5.7 1.1 1.2 2.1 1.2 1 0 1.7-.5 1.7-1.3 0-.8-.5-1.1-1.6-1.6l-.5-.2c-1.3-.5-2.1-1.2-2.1-2.5 0-1.3 1-2.2 2.6-2.2 1.1 0 1.9.4 2.5 1.3l-1.2.8c-.3-.5-.7-.7-1.2-.7-.6 0-.9.3-.9.7 0 .5.3.8 1.3 1.2l.5.2c1.5.6 2.4 1.2 2.4 2.7 0 1.6-1.2 2.5-2.9 2.5-1.6 0-2.6-.7-3.1-1.7l1.2-.7z" />
+                  </svg>
+                  JavaScript
+                </span>
+                <span class="tag" tabindex="0" data-tooltip="HTML5 & CSS3">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="#E44D26" d="M3 2l1.6 18L12 22l7.4-2L21 2H3z" />
+                    <path fill="#F16529" d="M12 3.6v16.7l5.9-1.6L19.2 3.6H12z" />
+                    <path fill="#FFF"
+                      d="M12 10.2H8.4l-.2-2.4H12V5.5H5.8l.6 7H12v-2.3zm0 5.9l-2.6-.7-.2-1.9H6.9l.3 3.7 4.8 1.3v-2.4z" />
+                  </svg>
+                  HTML/CSS
+                </span>
+                <span class="tag" tabindex="0" data-tooltip="Browser Geolocation API">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  Geolocation API
+                </span>
+                <span class="tag" tabindex="0" data-tooltip="MySQL Database">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <ellipse cx="12" cy="5" rx="9" ry="3" />
+                    <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                    <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                  </svg>
+                  MySQL
+                </span>
+              </div>
+              <div class="project-footer">
+                <div class="project-meta">
+                  <span class="project-badge project-badge--category">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                      <path d="M2 17l10 5 10-5" />
+                      <path d="M2 12l10 5 10-5" />
+                    </svg>
+                    Web App
+                  </span>
+                  <span class="project-badge project-badge--progress">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    In Progress
+                  </span>
+                </div>
+                <div class="project-actions">
+                  <button type="button" class="project-btn project-btn-details" data-project-open="sreegeotag">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10" />
+                      <line x1="12" y1="16" x2="12" y2="12" />
+                      <line x1="12" y1="8" x2="12.01" y2="8" />
+                    </svg>
+                    View Details
+                  </button>
+                  <a href="https://github.com/sreemanikandankaruppusamy-png/SreeGeoTag" target="_blank"
+                    rel="noopener noreferrer" class="project-btn project-btn-code">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path fill="currentColor"
+                        d="M12 .5A12 12 0 0 0 8.2 23.9c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.9 4.3 18.9 4.6 18.9 4.6c.6 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.4 5.9.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z" />
+                    </svg>
+                    Code
+                  </a>
+                  <span class="project-btn project-btn-demo is-disabled" aria-disabled="true"
+                    title="Live demo coming soon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                      <polyline points="15 3 21 3 21 9" />
+                      <line x1="10" y1="14" x2="21" y2="3" />
+                    </svg>
+                    Soon
+                  </span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 03 -->
+          <article class="project-card reveal" data-project-id="algoarena" data-category="web-apps applications">
+            <div class="project-thumb thumb-3">
+              <div class="thumb-overlay-pills">
+                <span class="thumb-pill thumb-pill--live"><span class="status-dot" aria-hidden="true"></span>2nd Prize ·
+                  HackXPO</span>
+                <span class="thumb-pill">Phaser 3 RPG</span>
+              </div>
+              <img src="algoarena.jpg"
+                alt="AlgoArena Gamified Data Structures and Algorithms Learning Platform preview">
+              <span class="project-index" aria-hidden="true">03</span>
+            </div>
+            <div class="project-body">
+              <p class="project-kicker">DSA RPG ADVENTURE · 15 WORLDS · 75 LEVELS</p>
+              <h3>AlgoArena</h3>
+              <p>Gamified Data Structures &amp; Algorithms Learning Platform — master data structures, defeat
+                challenges,
+                and sharpen algorithmic problem-solving through an interactive RPG adventure.</p>
+              <div class="tag-row">
+                <span class="tag" tabindex="0" data-tooltip="HTML5">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="#E44D26" d="M3 2l1.6 18L12 22l7.4-2L21 2H3z" />
+                    <path fill="#F16529" d="M12 3.6v16.7l5.9-1.6L19.2 3.6H12z" />
+                    <path fill="#FFF"
+                      d="M12 10.2H8.4l-.2-2.4H12V5.5H5.8l.6 7H12v-2.3zm0 5.9l-2.6-.7-.2-1.9H6.9l.3 3.7 4.8 1.3v-2.4zm3.5-5.9H12v2.3h2.1l-.2 2.9-1.9.5v2.4l4.2-1.2.5-6.9h-1.2zm.4-4.7H12v2.3h3.7l.2-2.3z" />
+                  </svg>
+                  HTML
+                </span>
+                <span class="tag" tabindex="0" data-tooltip="CSS3">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="#1572B6" d="M3 2l1.6 18L12 22l7.4-2L21 2H3z" />
+                    <path fill="#33A9DC" d="M12 3.6v16.7l5.9-1.6L19.2 3.6H12z" />
+                    <path fill="#FFF"
+                      d="M12 10.2H8.3l-.2-2.4H12V5.5H5.8l.6 7H12v-2.3zm0 5.9l-2.6-.7-.2-1.9H6.9l.3 3.7 4.8 1.3v-2.4zm3.5-5.9H12v2.3h2.1l-.2 2.9-1.9.5v2.4l4.2-1.2.5-6.9h-1.2zm.4-4.7H12v2.3h3.7l.2-2.3z" />
+                  </svg>
+                  CSS
+                </span>
+                <span class="tag" tabindex="0" data-tooltip="JavaScript (ES6+)">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect width="20" height="20" x="2" y="2" rx="3" fill="#F7DF1E" />
+                    <path fill="#111"
+                      d="M12.6 16.9c0 1.4-.8 2.1-2.1 2.1-.9 0-1.6-.4-2-1.1l1.2-.8c.2.4.4.6.8.6.4 0 .6-.2.6-.8v-4.7h1.5v4.7zm1.8.8c.5.7 1.1 1.2 2.1 1.2 1 0 1.7-.5 1.7-1.3 0-.8-.5-1.1-1.6-1.6l-.5-.2c-1.3-.5-2.1-1.2-2.1-2.5 0-1.3 1-2.2 2.6-2.2 1.1 0 1.9.4 2.5 1.3l-1.2.8c-.3-.5-.7-.7-1.2-.7-.6 0-.9.3-.9.7 0 .5.3.8 1.3 1.2l.5.2c1.5.6 2.4 1.2 2.4 2.7 0 1.6-1.2 2.5-2.9 2.5-1.6 0-2.6-.7-3.1-1.7l1.2-.7z" />
+                  </svg>
+                  JavaScript
+                </span>
+                <span class="tag" tabindex="0" data-tooltip="Phaser 3 Game Engine">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="2" y="6" width="20" height="12" rx="4" />
+                    <path d="M6 12h4M8 10v4" />
+                    <circle cx="15.5" cy="11" r="1" fill="currentColor" />
+                    <circle cx="17.5" cy="13" r="1" fill="currentColor" />
+                  </svg>
+                  Phaser 3
+                </span>
+              </div>
+              <div class="project-footer">
+                <div class="project-meta">
+                  <span class="project-badge project-badge--category">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                      <path d="M2 17l10 5 10-5" />
+                      <path d="M2 12l10 5 10-5" />
+                    </svg>
+                    Game / Web App
+                  </span>
+                  <span class="project-badge project-badge--live">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    2nd Prize
+                  </span>
+                </div>
+                <div class="project-actions">
+                  <button type="button" class="project-btn project-btn-details" data-project-open="algoarena">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10" />
+                      <line x1="12" y1="16" x2="12" y2="12" />
+                      <line x1="12" y1="8" x2="12.01" y2="8" />
+                    </svg>
+                    View Details
+                  </button>
+                  <a href="https://github.com/sreemanikandankaruppusamy-png/AlgoArenaHackExpo" target="_blank"
+                    rel="noopener noreferrer" class="project-btn project-btn-code">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path fill="currentColor"
+                        d="M12 .5A12 12 0 0 0 8.2 23.9c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.9 4.3 18.9 4.6 18.9 4.6c.6 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.4 5.9.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z" />
+                    </svg>
+                    Code
+                  </a>
+                  <a href="https://algo-arenacom.vercel.app/" target="_blank" rel="noopener noreferrer"
+                    class="project-btn project-btn-demo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                      <polyline points="15 3 21 3 21 9" />
+                      <line x1="10" y1="14" x2="21" y2="3" />
+                    </svg>
+                    Live Demo
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
         </div>
       </div>
+
+      <!-- PROJECT DETAILS MODAL -->
+      <div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle"
+        hidden>
+        <div class="project-modal-backdrop" data-modal-close></div>
+        <div class="project-modal-dialog" role="document">
+          <button type="button" class="project-modal-close" id="projectModalClose" aria-label="Close project details"
+            data-modal-close>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+          <div class="project-modal-content" id="projectModalContent"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVENTS -->
+    <section class="events" id="events">
+      <div class="events-bg-awards" id="eventsBgAwards" aria-hidden="true"></div>
+      <div class="section-inner">
+
+        <p class="eyebrow reveal">04 — Events</p>
+        <h2 class="reveal">Hackathons &amp; Workshops</h2>
+
+        <div class="events-showcase">
+          <div class="events-banner-track" aria-hidden="true"></div>
+
+          <!-- Route Map Connector Lines -->
+          <svg class="events-route-svg" viewBox="0 0 1000 320" preserveAspectRatio="none" aria-hidden="true">
+            <!-- Subtle map contour / secondary route lines -->
+            <path class="route-line-bg" d="M -20 155 Q 240 120, 500 175 T 1020 145" />
+            <path class="route-line-bg" d="M -20 280 Q 320 235, 620 270 T 1020 245" />
+
+            <!-- Primary dashed journey route connecting Event 1 -> Event 2 -> Event 3 -->
+            <path class="route-line-main" d="M 160 222 C 290 222, 360 290, 500 290 C 640 290, 710 222, 840 222" />
+
+            <!-- Waypoint dots & directional route ticks -->
+            <circle class="route-waypoint" cx="330" cy="256" r="4.5" />
+            <circle class="route-waypoint" cx="670" cy="256" r="4.5" />
+            <path class="route-arrow" d="M 326 251 L 335 256 L 326 261" />
+            <path class="route-arrow" d="M 666 251 L 675 256 L 666 261" />
+          </svg>
+
+          <div class="event-grid">
+
+            <!-- EVENT 1 -->
+            <article class="event-card event-card--coral reveal">
+              <div class="event-top-pin" aria-hidden="true">
+                <span class="event-pin-dot"></span>
+                <span class="event-pin-line"></span>
+              </div>
+
+              <a href="techfinix hackathon.png" target="_blank" rel="noopener noreferrer" class="event-medallion"
+                aria-label="View Techfinix'25 Certificate">
+                <img src="techfinix hackathon.png" alt="Techfinix 2025">
+              </a>
+
+              <div class="event-stem" aria-hidden="true"></div>
+
+              <div class="event-pill-header">
+                <span class="pill-dot pill-dot--left" aria-hidden="true"></span>
+                <h3>Techfinix'25</h3>
+                <span class="pill-dot pill-dot--right" aria-hidden="true"></span>
+              </div>
+
+              <div class="event-content">
+                <span class="event-type">Hackathon</span>
+
+                <p>
+                  Participated in my first technical symposium at Paavai
+                  Engineering College on November 7 &amp; 8, 2025.
+                  Participated in the Logical Festia event and gained
+                  valuable technical experience.
+                </p>
+
+                <div class="event-details">
+                  <span>📅 Nov 2025</span>
+                  <span>🏫 Paavai Engineering College</span>
+                </div>
+
+                <a href="techfinix hackathon.png" target="_blank" rel="noopener noreferrer" class="certificate-btn">
+                  📜 View Certificate
+                </a>
+              </div>
+            </article>
+
+            <!-- EVENT 2 (STAGGERED LOWER TIER) -->
+            <article class="event-card event-card--teal event-card--staggered reveal">
+              <div class="event-top-pin" aria-hidden="true">
+                <span class="event-pin-dot"></span>
+                <span class="event-pin-line"></span>
+              </div>
+
+              <a href="cse certificate.jpeg" target="_blank" rel="noopener noreferrer" class="event-medallion"
+                aria-label="View Smart Campus Hackathon'26 Certificate">
+                <img src="cse certificate.jpeg" alt="Smart Campus Hackathon 2026 Certificate">
+              </a>
+
+              <div class="event-stem" aria-hidden="true"></div>
+
+              <div class="event-pill-header">
+                <span class="pill-dot pill-dot--left" aria-hidden="true"></span>
+                <h3>Smart Campus Hackathon'26</h3>
+                <span class="pill-dot pill-dot--right" aria-hidden="true"></span>
+              </div>
+
+              <div class="event-content">
+                <span class="event-type">Hackathon</span>
+
+                <p>
+                  Participated in a hands-on hackathon and built the Digital Attendance Management System
+                  application.
+                </p>
+
+                <div class="event-details">
+                  <span>📅 Jan 2026</span>
+                  <span>💻 GCE Erode</span>
+                </div>
+
+                <a href="cse certificate.jpeg" target="_blank" rel="noopener noreferrer" class="certificate-btn">
+                  📜 View Certificate
+                </a>
+              </div>
+            </article>
+
+            <!-- EVENT 3 (WINNER) -->
+            <article class="event-card event-card--amber event-card--winner reveal">
+              <div class="event-top-pin" aria-hidden="true">
+                <span class="event-pin-dot"></span>
+                <span class="event-pin-line"></span>
+              </div>
+
+              <a href="2nd%20price%20.jpeg" target="_blank" rel="noopener noreferrer" class="event-medallion"
+                aria-label="View HackXPO 2026-27 Second Prize Certificate">
+                <img src="2nd%20price%20.jpeg" alt="HackXPO 2026-27 Second Prize Certificate">
+              </a>
+
+              <div class="event-stem" aria-hidden="true"></div>
+
+              <div class="event-pill-header">
+                <span class="pill-dot pill-dot--left" aria-hidden="true"></span>
+                <h3>HackXPO 2026-27</h3>
+                <span class="pill-dot pill-dot--right" aria-hidden="true"></span>
+              </div>
+
+              <div class="event-content">
+                <span class="event-type event-type--winner">🏆 HackXPO · 2nd Prize</span>
+
+                <p>
+                  Secured Second Prize in HackXPO 2026-27, organized by the Department of Information Technology &amp;
+                  Association of Information Technologists, where we built AlgoArena—a gamified educational platform
+                  that transforms how students learn Data Structures and Algorithms (DSA).
+                </p>
+
+                <div class="event-details">
+                  <span>📅 10 Sep 2026</span>
+                  <span>🏫 GCE Erode (IT Dept)</span>
+                </div>
+
+                <a href="2nd%20price%20.jpeg" target="_blank" rel="noopener noreferrer" class="certificate-btn">
+                  📜 View Certificate
+                </a>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="timeline" id="timeline">
+      <div class="timeline-bg-patterns" id="timelineBgPatterns" aria-hidden="true"></div>
+      <div class="section-inner">
+        <p class="eyebrow reveal">05 — Journey</p>
+        <h2 class="reveal">Education &amp; milestones</h2>
+
+        <div class="timeline-journey">
+          <!-- Winding double-lined road SVG matching the illustration -->
+          <svg class="timeline-road-svg" viewBox="0 0 1000 560" preserveAspectRatio="none" aria-hidden="true">
+            <!-- Gentle hill horizon under top college crest -->
+            <path class="road-hill" d="M 300 105 Q 500 55, 720 110" />
+            <!-- Soft road surface fill -->
+            <path class="road-surface"
+              d="M 520 78 C 680 120, 680 210, 480 265 C 290 318, 300 415, 540 495 L 615 535 L 485 535 L 455 505 C 215 425, 210 300, 430 245 C 610 198, 605 130, 470 86 Z" />
+            <!-- Outer road curb lines -->
+            <path class="road-edge" d="M 470 86 C 605 130, 610 198, 430 245 C 210 300, 215 425, 455 505 L 485 535" />
+            <path class="road-edge" d="M 520 78 C 680 120, 680 210, 480 265 C 290 318, 300 415, 540 495 L 615 535" />
+            <!-- Dashed center lane -->
+            <path class="road-center-dash"
+              d="M 495 82 C 642 125, 645 204, 455 255 C 250 309, 258 420, 498 500 L 550 535" />
+            <!-- Route waypoint pins along the bends -->
+            <circle class="road-pin" cx="555" cy="112" r="7" />
+            <circle class="road-pin" cx="355" cy="285" r="7" />
+            <circle class="road-pin" cx="468" cy="488" r="7" />
+          </svg>
+
+          <div class="timeline-list">
+            <div class="timeline-item timeline-item--left reveal">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <div class="timeline-card-head">
+                  <span class="timeline-date">1st Year</span>
+                  <span class="timeline-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <path d="M22 10l-10-5-10 5 10 5 10-5z" />
+                      <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                      <path d="M22 10v6" />
+                    </svg>
+                  </span>
+                </div>
+                <h4>1st Year — The Foundation</h4>
+                <p>Started with curiosity, explored programming, learned the fundamentals and discovered my passion for
+                  development.</p>
+              </div>
+            </div>
+
+            <div class="timeline-item timeline-item--right reveal">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <div class="timeline-card-head">
+                  <span class="timeline-date">2nd Year</span>
+                  <span class="timeline-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <path d="M3 21h18" />
+                      <path d="M5 21V8l7-4 7 4v13" />
+                      <path d="M9 21v-5h6v5" />
+                      <path d="M12 4V1l3 1.5L12 4" />
+                    </svg>
+                  </span>
+                </div>
+                <h4>2nd Year — The Growth</h4>
+                <p>Building real-world projects, exploring new technologies, contributing to open source and growing
+                  through hands-on experiences.</p>
+              </div>
+            </div>
+
+            <div class="timeline-item timeline-item--left reveal">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <div class="timeline-card-head">
+                  <span class="timeline-date">Future</span>
+                  <span class="timeline-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <path d="M6 9H4a2 2 0 0 1-2-2V5h4" />
+                      <path d="M18 9h2a2 2 0 0 0 2-2V5h-4" />
+                      <path d="M6 4h12v6a6 6 0 0 1-12 0V4z" />
+                      <path d="M12 16v4" />
+                      <path d="M8 20h8" />
+                    </svg>
+                  </span>
+                </div>
+                <h4>Future</h4>
+                <p>Aspiring Software Engineer | AI Enthusiast, exploring emerging technologies and innovation.<br />
+                  Building impactful solutions, contributing to open source, and turning ideas into reality. 🚀</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="contact-bg-icons" id="contactBgIcons" aria-hidden="true"></div>
+      <div class="section-inner">
+        <p class="eyebrow reveal">06 — Contact</p>
+        <h2 class="reveal"> Open To Talk.</h2>
+        <p class="contact-sub reveal">Have a project, an internship, or just want to talk tech? My inbox is open.</p>
+
+        <div class="contact-grid">
+          <form class="contact-form reveal" id="contactForm"
+            action="https://formsubmit.co/sreemanikandankaruppusamy@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New portfolio contact message" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+
+            <div class="contact-form-head">
+              <div>
+                <h3 class="contact-form-title">Send a Message</h3>
+                <p class="contact-form-desc">Fill out the form and I’ll get back to you shortly.</p>
+              </div>
+              <span class="contact-availability">
+                <span class="availability-dot" aria-hidden="true"></span>
+                Available
+              </span>
+            </div>
+
+            <div class="form-row-pair">
+              <div class="form-row">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-row">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me about your project or opportunity..."
+                required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-wide contact-submit-btn">
+              <span>Send message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </button>
+            <p class="form-note" id="formNote" aria-live="polite"></p>
+          </form>
+
+          <div class="contact-phone-stage reveal">
+            <div class="contact-phone-deco" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+
+            <div class="contact-phone-frame" aria-hidden="true">
+              <div class="contact-phone-screen">
+                <div class="contact-phone-notch">
+                  <span class="phone-speaker"></span>
+                  <span class="phone-cam"></span>
+                </div>
+                <div class="contact-phone-gloss"></div>
+              </div>
+              <span class="contact-phone-btn"></span>
+            </div>
+
+            <div class="contact-links">
+              <a href="tel:+919488043440" class="contact-link contact-link--1" aria-label="Mobile: +91 94880 43440">
+                <span class="contact-link-value">+91 94880 43440</span>
+                <span class="contact-pill-badge" aria-hidden="true">
+                  <svg class="badge-burst" viewBox="0 0 64 64">
+                    <polygon
+                      points="32,2 36,8 42,4 44,11 51,9 50,17 58,17 55,24 62,27 56,32 62,37 55,40 58,47 50,47 51,55 44,53 42,60 36,56 32,62 28,56 22,60 20,53 13,55 14,47 6,47 9,40 2,37 8,32 2,27 9,24 6,17 14,17 13,9 20,11 22,4 28,8" />
+                  </svg>
+                  <span class="badge-core">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
+                    </svg>
+                  </span>
+                </span>
+              </a>
+
+              <a href="mailto:sreemanikandankaruppusamy@gmail.com" class="contact-link contact-link--2"
+                aria-label="Email: sreemanikandankaruppusamy@gmail.com">
+                <span class="contact-link-value">sreemanikandankaruppusamy@gmail.com</span>
+                <span class="contact-pill-badge" aria-hidden="true">
+                  <svg class="badge-burst" viewBox="0 0 64 64">
+                    <polygon
+                      points="32,2 36,8 42,4 44,11 51,9 50,17 58,17 55,24 62,27 56,32 62,37 55,40 58,47 50,47 51,55 44,53 42,60 36,56 32,62 28,56 22,60 20,53 13,55 14,47 6,47 9,40 2,37 8,32 2,27 9,24 6,17 14,17 13,9 20,11 22,4 28,8" />
+                  </svg>
+                  <span class="badge-core">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <rect x="3" y="5" width="18" height="14" rx="2" />
+                      <path d="M3 7l9 6 9-6" />
+                    </svg>
+                  </span>
+                </span>
+              </a>
+
+              <a href="https://www.linkedin.com/in/sree-manikandan-k-9a7524364?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                target="_blank" rel="noopener noreferrer" class="contact-link contact-link--3"
+                aria-label="LinkedIn: Sree Manikandan K">
+                <span class="contact-link-value">LinkedIn · Sree Manikandan K</span>
+                <span class="contact-pill-badge" aria-hidden="true">
+                  <svg class="badge-burst" viewBox="0 0 64 64">
+                    <polygon
+                      points="32,2 36,8 42,4 44,11 51,9 50,17 58,17 55,24 62,27 56,32 62,37 55,40 58,47 50,47 51,55 44,53 42,60 36,56 32,62 28,56 22,60 20,53 13,55 14,47 6,47 9,40 2,37 8,32 2,27 9,24 6,17 14,17 13,9 20,11 22,4 28,8" />
+                  </svg>
+                  <span class="badge-core">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5A1.96 1.96 0 1 0 5.25 7.42 1.96 1.96 0 0 0 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.22 8.22C14.37 8.22 13.53 9.24 13.07 9.96V8.5H9.7C9.75 9.45 9.7 19.5 9.7 19.5H13.07V13.36C13.07 13.02 13.1 12.69 13.2 12.45C13.47 11.78 14.08 11.09 15.12 11.09C16.46 11.09 17.07 12.11 17.07 13.6V19.5H20.44V13.02Z" />
+                    </svg>
+                  </span>
+                </span>
+              </a>
+
+              <a href="https://github.com/sreemanikandankaruppusamy-png" target="_blank" rel="noopener noreferrer"
+                class="contact-link contact-link--4" aria-label="GitHub: sreemanikandankaruppusamy-png">
+                <span class="contact-link-value">github.com/sreemanikandankaruppusamy-png</span>
+                <span class="contact-pill-badge" aria-hidden="true">
+                  <svg class="badge-burst" viewBox="0 0 64 64">
+                    <polygon
+                      points="32,2 36,8 42,4 44,11 51,9 50,17 58,17 55,24 62,27 56,32 62,37 55,40 58,47 50,47 51,55 44,53 42,60 36,56 32,62 28,56 22,60 20,53 13,55 14,47 6,47 9,40 2,37 8,32 2,27 9,24 6,17 14,17 13,9 20,11 22,4 28,8" />
+                  </svg>
+                  <span class="badge-core">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 2C6.48 2 2 6.58 2 12.24c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-1.04-.01-1.89-2.78.62-3.37-1.2-3.37-1.2-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.35 9.35 0 0 1 5.01 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.22 10.22 0 0 0 22 12.24C22 6.58 17.52 2 12 2z" />
+                    </svg>
+                  </span>
+                </span>
+              </a>
+            </div>
+
+            <div class="contact-connect-tag">
+              <span class="connect-bar" aria-hidden="true"></span>
+              <span>CONNECT WITH ME!</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="section-inner footer-inner">
+      <span>© <span id="year"></span> Sree Manikandan K. Built with plain HTML, CSS &amp; JS.</span>
+      <div class="footer-socials">
+        <a href="https://github.com/sreemanikandankaruppusamy-png" target="_blank" rel="noopener noreferrer"
+          aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor"
+              d="M12 .5A12 12 0 0 0 8.2 23.9c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.9 4.3 18.9 4.6 18.9 4.6c.6 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.4 5.9.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z" />
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/sree-manikandan-k-9a7524364?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+          target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor"
+              d="M20.45 20.45h-3.56v-5.58c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.68H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27ZM5.32 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13Zm1.78 13.02H3.54V9H7.1v11.45ZM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.8 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.2 0 22.23 0Z" />
+          </svg>
+        </a>
+      </div>
     </div>
-  </section>
- 
-</main>
- 
-<footer class="footer">
-  <div class="section-inner footer-inner">
-    <span>© <span id="year"></span> Sree Manikandan K. Built with plain HTML, CSS &amp; JS.</span>
-    <div class="footer-socials">
-      <a href="https://github.com/sreemanikandankaruppusamy-png" target="_blank" rel="noopener" aria-label="GitHub">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5A12 12 0 0 0 8.2 23.9c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.9 4.3 18.9 4.6 18.9 4.6c.6 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.4 5.9.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
-      </a>
-      <a href="https://www.linkedin.com/in/sree-manikandan-k-9a7524364?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" aria-label="LinkedIn">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.58c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.68H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27ZM5.32 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13Zm1.78 13.02H3.54V9H7.1v11.45ZM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.8 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.2 0 22.23 0Z"/></svg>
-      </a>
-    </div>
-  </div>
-</footer>
- 
-<script src="script.js"></script>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
+
 </html>
- 

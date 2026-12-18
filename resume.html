@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -47,13 +47,16 @@
           <h2>Contact</h2>
           <p>Email: <a href="mailto:sreemanikandankaruppusamy@gmail.com">sreemanikandankaruppusamy@gmail.com</a></p>
           <p>Phone: <a href="tel:+919488043440">+91 94880 43440</a></p>
-          <p>GitHub: <a href="https://github.com/sreemanikandankaruppusamy-png" target="_blank" rel="noopener">sreemanikandankaruppusamy-png</a></p>
-          <p>LinkedIn: <a href="https://www.linkedin.com/in/sree-manikandan-k-9a7524364?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener">Sree Manikandan K</a></p>
+          <p>GitHub: <a href="https://github.com/sreemanikandankaruppusamy-png" target="_blank" rel="noopener noreferrer">sreemanikandankaruppusamy-png</a></p>
+          <p>LinkedIn: <a href="https://www.linkedin.com/in/sree-manikandan-k-9a7524364?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer">Sree Manikandan K</a></p>
         </section>
       </div>
     </section>
   </main>
   <script>
+    const savedResumeTheme = localStorage.getItem('portfolio-theme-v2');
+    document.documentElement.setAttribute('data-theme', savedResumeTheme === 'light' ? 'light' : 'dark');
+
     document.getElementById('backButton').addEventListener('click', () => {
       if (window.history.length > 1) {
         window.history.back();
